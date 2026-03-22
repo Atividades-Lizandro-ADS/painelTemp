@@ -1,0 +1,11 @@
+@let temp = (temperatura$ | async);
+<main>
+    <app-aviso></app-aviso>
+    <div class="current-temp" [ngClass]="(temp ?? 0) > 80 ? 'danger' : 'fine'">
+        <p>{{temp}} °C</p>
+    </div>
+    <div class="buttons">
+        <app-painelbutton (clicado)="aumentar()">+</app-painelbutton>
+        <app-painelbutton (clicado)="diminuir()">-</app-painelbutton>
+    </div>
+</main>

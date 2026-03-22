@@ -1,0 +1,29 @@
+:host {
+  display: block;
+  width: 100%;
+}
+div{
+    margin: 0 auto;
+    width: 80%;
+    height: 100%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 8px;
+    border: 2px solid;
+    font-weight: 600;
+
+    &.fine {
+        background-color: #d4edda;
+        border-color: #2e7d32;
+        color: #2e7d32;
+    }
+
+    &.danger {
+        background-color: #f8d7da;
+        border-color: #c62828;
+        color: #c62828;
+    }
+}

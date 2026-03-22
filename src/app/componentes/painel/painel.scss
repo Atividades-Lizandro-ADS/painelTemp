@@ -1,0 +1,44 @@
+main{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+
+    .buttons{
+        display: flex;
+        flex-direction: row;
+        gap: 20px;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .current-temp {
+        width: 150px;
+        height: 150px;
+
+        border-radius: 50%;
+        border: 6px solid;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        font-size: 1.8rem;
+        font-weight: bold;
+
+        &.fine {
+            border-color: #2e7d32;
+            color: #2e7d32;
+            background-color: #e8f5e9;
+        }
+    
+        &.danger {
+            border-color: #c62828;
+            color: #c62828;
+            background-color: #fdecea;
+        }
+    }
+
+}
